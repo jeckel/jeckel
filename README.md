@@ -14,11 +14,11 @@ Hi There...
 
 ## My recent followers
 
-- [S4IL21](https://github.com/S4IL21)
 - [jeremyvol](https://github.com/jeremyvol)
 - [algofunction](https://github.com/algofunction)
 - [wikub](https://github.com/wikub)
 - [cpxPratik](https://github.com/cpxPratik)
+- [sebdec](https://github.com/sebdec)
 
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=jeckel)](https://github.com/anuraghazra/github-readme-stats)
